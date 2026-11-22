@@ -2,7 +2,7 @@
 
 # Four Security Vulnerabilities Report
 
-Peace be upon you and the mercy of Allah and His blessings.
+
 
 In this report, I will discuss the most important part where website vulnerabilities usually occur, which is **user input**. In other words, what the user sends to you and how you handle their message. From an initial perspective, the topic may seem simple, but it's more dangerous than you might expect. Let me give you an example to clarify the picture.
 
